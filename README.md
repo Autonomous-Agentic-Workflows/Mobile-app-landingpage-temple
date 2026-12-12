@@ -1,3 +1,5 @@
+> Imported copy of [sandoche/Mobile-app-landingpage-template](https://github.com/sandoche/Mobile-app-landingpage-template) by sandoche, kept for reference.
+
 <p align="center">
   <img src="/docs/animation/animation.gif" width="150">
 </p>
